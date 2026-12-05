@@ -1416,6 +1416,7 @@ begin
   FOperator := nil;
   FFunction := nil;
   FAST := nil;
+  FRegister.Free;
   inherited;
 end;
 
